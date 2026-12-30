@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}">
+<title>{{NAME}}: compact and pruned vision-language models</title>
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="static/style.css?v={{VERSION}}">
+<link rel="stylesheet" href="static/hub.css?v={{VERSION}}">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="static/icon.svg" alt="" width="30" height="30">{{NAME}}</a>
+    <nav aria-label="Project links">{{PAPERS}}<button type="button" id="theme">Dark</button></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Keep fewer tokens, <span>or pick a smaller model?</span></h1>
+    <div>
+    <p class="lede">Reported scores for {{METHODS}} visual token reduction methods and {{MODELS}} vision-language models, side by side on the same benchmarks.</p>
+    <p class="fresh">Last checked for new models and papers on {{UPDATED}}.</p>
+    </div>
+  </section>
+  <div id="app"></div>
+  <noscript><p>This site needs JavaScript. The data is also available as <a href="data/pruning.csv">pruning results</a> and <a href="data/models_leaderboard.csv">models</a>.</p></noscript>
+</main>
+<footer class="site"><div class="wrap">Pruning scores are copied from the cited papers; those marked “read automatically” have not been checked by hand. Model scores come from the <a href="https://huggingface.co/spaces/opencompass/open_vlm_leaderboard">OpenVLM Leaderboard</a>, or from the authors where marked. Download: <a href="data/pruning.csv">pruning results</a>, <a href="data/models_leaderboard.csv">leaderboard models</a>, <a href="data/models_manual.csv">other models</a>. {{CORRECT}}</div></footer>
+{{SCRIPTS}}
+</body>
+</html>

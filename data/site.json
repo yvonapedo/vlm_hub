@@ -1,0 +1,7 @@
+{
+ "name": "VLM Research Hub",
+ "description": "Compare visual token pruning methods and compact vision-language models on shared benchmarks.",
+ "papers_url": "https://yvonapedo.github.io/lean-mllm-hub/",
+ "repo_url": "https://github.com/yvonapedo/vlm_hub",
+ "contact_email": "yvonapedo@gmail.com"
+}

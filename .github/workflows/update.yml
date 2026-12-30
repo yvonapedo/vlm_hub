@@ -1,0 +1,61 @@
+name: Update data and publish
+
+on:
+  schedule:
+    - cron: "47 6 * * *"   # every day at 06:47 UTC, after LeanMLLM Hub
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: vlm-hub
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check for new models, papers and scores
+        id: find
+        if: github.event_name != 'push'
+        continue-on-error: true   # the site is still published if a source is down
+        run: python scripts/update_data.py
+      - name: Test and build
+        run: |
+          python -m unittest discover tests
+          python scripts/build_site.py
+      - name: Save new data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/models_leaderboard.csv data/pruning_auto.csv data/methods_auto.csv data/papers_read.json data/awaiting.json data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update data on $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Report a failed update
+        if: steps.find.outcome == 'failure'
+        run: |
+          echo "::error::One of the sources could not be read. The site keeps its last good data and tries again tomorrow."
+          exit 1

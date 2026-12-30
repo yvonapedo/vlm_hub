@@ -1,0 +1,12 @@
+Model,Projector,Token reduction,Link,Venue,Before encoder,Text encoder,After projector,FLOPs,Quality,Citations,Code,Notes
+LLaVA-OneVision-0.5B,2-MLP,Dynamic compression,,,,,,2.2T,Excellent,,,Unified vision-language understanding
+LLaVA-OneVision-7B,2-MLP,Dynamic compression,,,,,,2.2T,Excellent,,,Unified vision-language understanding
+LLaVA-OneVision-72B,2-MLP,Dynamic compression,,,,,,2.2T,Excellent,84,,Unified vision-language understanding
+Qwen2.5-VL-3B,MLP,Spatial grouping,,,,,,1.4T,Excellent,,,lightweight Qwen VL
+Qwen2.5-VL-7B,MLP,Spatial grouping,,,,,,1.4T,Excellent,,,lightweight Qwen VL
+Qwen2.5-VL-72B,MLP,Spatial grouping,,,,,,1.4T,Excellent,,,
+SmolVLM-256M,MLP,"Image split, pixel shuffle",,arXiv,,,,0.3T,Very Good,,,Tiny efficient vision-language model
+SmolVLM-500M,MLP,"Image split, pixel shuffle",,arXiv,,,,0.3T,Very Good,,,Tiny efficient vision-language model
+SmolVLM-Instruct,MLP,"Image split, pixel shuffle",,arXiv,,,,0.3T,Very Good,78,,Tiny efficient vision-language model
+360VL-70B,,,https://huggingface.co/qihoo360/360VL-70B,,,,,,,,,
+MiniCPM-V-2.6,,,https://huggingface.co/openbmb/MiniCPM-V-2_6,,,,,,,,,

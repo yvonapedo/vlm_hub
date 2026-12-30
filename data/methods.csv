@@ -1,0 +1,34 @@
+Method,Venue,Year,Paper,Code
+ToMe,ICLR 2023,2023,https://arxiv.org/abs/2210.09461,
+FastV,ECCV 2024,2024,https://arxiv.org/abs/2403.06764,https://github.com/pkunlp-icler/FastV
+HiRED,AAAI 2025,2025,https://arxiv.org/abs/2408.10945,https://github.com/hasanar1f/HiRED
+TRIM,COLING 2025,2025,https://arxiv.org/abs/2409.10994,
+PyramidDrop,CVPR 2025,2025,https://arxiv.org/abs/2410.17247,https://github.com/Cooperx521/PyramidDrop
+VisionZip,CVPR 2025,2025,https://arxiv.org/abs/2412.04467,https://github.com/dvlab-research/VisionZip
+SparseVLM,ICML 2025,2025,https://arxiv.org/abs/2410.04417,https://github.com/Gumpest/SparseVLMs
+HiPrune,AAAI 2026,2026,https://arxiv.org/abs/2508.00553,https://github.com/Danielement321/HiPrune
+SAINT,arXiv 2025,2025,https://arxiv.org/abs/2503.11549,
+FitPrune,AAAI 2025,2025,https://arxiv.org/abs/2409.10197,https://github.com/ywh187/FitPrune
+FasterVLM,arXiv 2024,2024,https://arxiv.org/abs/2412.01818v1,https://github.com/Theia-4869/VisPruner
+LLaVA-Mini,ICLR 2025,2025,https://arxiv.org/abs/2501.03895,https://github.com/ictnlp/LLaVA-Mini
+SVD-Prune,WACV 2027,2026,https://arxiv.org/abs/2611.02284,https://github.com/anoncvlab/svdPrune
+DART,EMNLP 2025,2025,https://arxiv.org/abs/2502.11494,https://github.com/ZichenWen1/DART
+CDPruner,NeurIPS 2025,2025,https://arxiv.org/abs/2506.10967,https://github.com/Theia-4869/CDPruner
+VisPruner,ICCV 2025,2025,https://arxiv.org/abs/2412.01818,https://github.com/Theia-4869/VisPruner
+HoloV,NeurIPS 2025,2025,https://arxiv.org/abs/2510.02912,
+VScan,TMLR 2026,2026,https://arxiv.org/abs/2505.22654,https://github.com/Tencent/SelfEvolvingAgent
+MustDrop,arXiv 2024,2024,https://arxiv.org/abs/2411.10803,https://github.com/liuting20/MustDrop
+IDPruner,arXiv 2026,2026,https://arxiv.org/abs/2602.13315,https://github.com/Tencent/AngelSlim
+SPARE,arXiv 2026,2026,https://arxiv.org/abs/2606.18681,
+CRISP,arXiv 2026,2026,https://arxiv.org/abs/2607.16326,
+SIEVE,arXiv 2026,2026,https://arxiv.org/abs/2608.10489,
+ResPrune,TCSVT 2026,2026,https://arxiv.org/abs/2603.21105,
+CrisPrune,ACL 2026 Findings,2026,https://doi.org/10.18653/v1/2026.findings-acl.663,
+LearnPruner,ICLR 2026,2026,https://arxiv.org/abs/2604.23950,
+EntropyPrune,EMNLP 2026 Findings,2026,https://arxiv.org/abs/2602.17196,https://github.com/YahongWang1/EntropyPrune
+ATP-LLaVA,CVPR 2025,2025,https://arxiv.org/abs/2412.00447,
+PruMerge,ICCV 2025,2025,https://arxiv.org/abs/2403.15388,
+PruMerge+,ICCV 2025,2025,https://arxiv.org/abs/2403.15388,
+Matryoshka,ICLR 2025,2025,https://arxiv.org/abs/2405.17430,
+VoCo-LLaMA,CVPR 2025,2025,https://arxiv.org/abs/2406.12275,
+VLVLM,arXiv 2026,2026,https://arxiv.org/abs/2612.06803,https://github.com/skai-research/VLVLM

@@ -1,0 +1,1807 @@
+[
+ {
+  "arxiv": "2612.43259",
+  "authors": [
+   "Xinqing Li",
+   "Shuhao Kang",
+   "Tianzhi Zhu",
+   "Le Zhang",
+   "Ming-Ming Cheng",
+   "Yun Liu"
+  ],
+  "code": "",
+  "date": "2026-12-27",
+  "summary": "We introduce ForeRoute, a lightweight pre-LLM router that shifts full-view supervision upstream to visual token selection.",
+  "title": "You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.41930",
+  "authors": [
+   "Erqi Fang",
+   "Xiaoyu Zhang",
+   "Hongming Liang",
+   "Jiaqi Liu",
+   "Junzhi Liu",
+   "Xuhang Chen",
+   "Qiyang Xiao",
+   "Aoduo Li",
+   "Chi-Man Pun",
+   "Weihuang Liu"
+  ],
+  "code": "",
+  "date": "2026-12-25",
+  "summary": "Based on this, we design an origin attribution probe, which together with controlled keep sets shows that Qwen2.5-VL and Qwen3-VL read the origin from the first row of the token grid, InternVL3.5 from its global thumbnail, GLM-4.6V mostly from outside the grid once the image is compressed, and MiMo-VL hardly from position ids at all.",
+  "title": "Don't Lose the Reference: Preserving Visual Grounding under Token Compression",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.40503",
+  "authors": [
+   "Yu Zhou",
+   "Yuze He",
+   "Mengfei Xia",
+   "Sheng Ye",
+   "Changsong Lei",
+   "Kairui Wen",
+   "Shaocong Wang",
+   "Yong-Jin Liu"
+  ],
+  "code": "",
+  "date": "2026-12-24",
+  "summary": "Building on this prior, we propose PlanePruner, a plane-guided visual token compression framework for 3D spatial reasoning that combines aggregation guided by shared surfaces with feature enhancement before pooling.",
+  "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.40326",
+  "authors": [
+   "Tianyi Ma",
+   "Xinyi Xu",
+   "Xurui Li",
+   "Dayou Huang",
+   "Yu Zhou"
+  ],
+  "code": "https://github.com/HUST-SLOW/AnomalyPruning",
+  "date": "2026-12-24",
+  "summary": "We propose AnomalyPruning, a two-stage visual token pruning framework that consists of pre-LLM redundancy reduction and task-relevant token selection within the LLM.",
+  "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.43223",
+  "authors": [
+   "Yuhui Lin",
+   "Siyue Yu",
+   "Guangliang Cheng",
+   "Jimin Xiao"
+  ],
+  "code": "",
+  "date": "2026-12-23",
+  "summary": "To address this issue, we propose Complementary Selector (CoSelector), a training-free instruction and scene joint guidance strategy for efficient visual token selection in scene-level 3D MLLMs.",
+  "title": "Beyond Instruction or Scene: Complementary Guidance for Training-Free Visual Token Selection in 3D MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.34850",
+  "authors": [
+   "Shuai Wang",
+   "Shitong Shao",
+   "Qi Xuan",
+   "Zhaowei Zhu",
+   "Jiaheng Wei"
+  ],
+  "code": "",
+  "date": "2026-12-21",
+  "summary": "To comprehensively address these limitations, we first propose FlashPruner, a lightweight module that selects the most helpful vision tokens without relying on attention maps, significantly reducing prefill time.",
+  "title": "Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "arxiv": "2612.33950",
+  "authors": [
+   "Mengyu Wu",
+   "Cheng Cui",
+   "Ting Sun",
+   "Suyin Liang",
+   "Yi Liu"
+  ],
+  "code": "",
+  "date": "2026-12-21",
+  "summary": "We propose BlackHoleMerge, a training-based, content-adaptive method for visual-token compression in document parsing VLMs.",
+  "title": "BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.32705",
+  "authors": [
+   "Tien Dang",
+   "Truong-Son Hy"
+  ],
+  "code": "https://github.com/HySonLab/pathmamba-vlm",
+  "date": "2026-12-20",
+  "summary": "We propose PathMambaVLM, a Mamba-based encoder that compresses an arbitrary number of WSI patch embeddings into a fixed-length visual prefix, fully decoupling the LLM inference cost from slide size.",
+  "title": "PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.29796",
+  "authors": [
+   "Peyman Gholami",
+   "Robert Xiao",
+   "Leonid Sigal"
+  ],
+  "code": "",
+  "date": "2026-12-17",
+  "summary": "We show that the sensitivity of a VLM's answer to each visual representation can provide effective supervision for token selection.",
+  "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
+  "venue": "ICLR 2027"
+ },
+ {
+  "arxiv": "2612.26129",
+  "authors": [
+   "Yufeng Li",
+   "Peng Zeng",
+   "Dezhang Kong",
+   "Changting Lin",
+   "Yunzhao Wei",
+   "Chen Ye",
+   "Xuyang Teng",
+   "Meng Han"
+  ],
+  "code": "https://github.com/LYF199903/PERSIST",
+  "date": "2026-12-16",
+  "summary": "We therefore propose a new compression-robust attack, Partial-Evidence Robustness through Interaction Suppression and Tail Optimization (PERSIST).",
+  "title": "When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.25768",
+  "authors": [
+   "Haitian Zhang",
+   "Junzhe Zhou",
+   "Luxi Li",
+   "Mohan Liu",
+   "Lin Wang"
+  ],
+  "code": "",
+  "date": "2026-12-16",
+  "summary": "To address the limited scale of existing multi-sensor benchmarks, we introduce SensorVQA, with RGB-thermal and RGB-depth datasets that label whether each question requires RGB, the auxiliary sensor, or either; its QA pairs are generated by GPT-6 Astra and verified by humans.",
+  "title": "Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.19903",
+  "authors": [
+   "Xiuyang Wu",
+   "Yangning Li",
+   "Shuo Guo",
+   "Haoyun Wang",
+   "Yinghui Li",
+   "Yankai Chen",
+   "Hai-Tao Zheng",
+   "Hui Wang",
+   "Wenhao Jiang",
+   "Philip S. Yu"
+  ],
+  "code": "",
+  "date": "2026-12-12",
+  "summary": "Based on these findings, we propose NaCo (Native Atomic Coverage), which treats each cluster or singleton as an atomic unit and keeps the top-K tokens by unit-smoothed importance minus local duplication, preserving singletons while sparsely sampling clusters.",
+  "title": "NaCo: Visual Context Compression for Native MLLMs via Atomic Cluster--Singleton Coverage",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.18674",
+  "authors": [
+   "Wenbo Li",
+   "Ji Ma",
+   "Wei Suo",
+   "Peng Wang"
+  ],
+  "code": "",
+  "date": "2026-12-11",
+  "summary": "Building on these insights, we propose Sample- and Layer-adaptive Acceleration (SLA), a training-free framework that adaptively determines whether to enable M-ICL for each query and how to prune visual tokens across layers.",
+  "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.16368",
+  "authors": [
+   "Jiatong Si",
+   "Zhengyang Liang",
+   "Zhihan Zhang",
+   "Lizi Liao"
+  ],
+  "code": "",
+  "date": "2026-12-10",
+  "summary": "We present ResiSight, an OPSD framework that adapts one decoder across visual-token budgets while regulating this guidance.",
+  "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.16326",
+  "authors": [
+   "Xinqing Li",
+   "Xu Zhang",
+   "Xindong Zhang",
+   "Yu-Huan Wu",
+   "Ming-Ming Cheng",
+   "Lei Zhang",
+   "Yun Liu"
+  ],
+  "code": "",
+  "date": "2026-12-10",
+  "summary": "We introduce Agent4FastVLM, a skill-centric agentic framework for quality-constrained VLM compression and deployment.",
+  "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.14464",
+  "authors": [
+   "Minyoung Lee",
+   "Ki-Seok Chung"
+  ],
+  "code": "https://github.com/lmo970901/REFILL",
+  "date": "2026-12-09",
+  "summary": "We propose REFILL, a training-free method that separates first-answer computation from reusable visual key-value (KV) cache preparation.",
+  "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.13312",
+  "authors": [
+   "Jun Ling",
+   "Xuzheng Yang",
+   "Meiling Tao",
+   "Peng Wang",
+   "Yang Yang",
+   "Heng Tao Shen"
+  ],
+  "code": "https://github.com/newLLing/AI-Math-AI",
+  "date": "2026-12-08",
+  "summary": "To make these choices explicit, we propose AI-Math-AI, whose factorized search space pairs a mathematical formulation specifying what to preserve with a mathematical tool for deriving a selection rule.",
+  "title": "Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.12334",
+  "authors": [
+   "Na Yan",
+   "Yansha Deng",
+   "Robert Schober"
+  ],
+  "code": "",
+  "date": "2026-12-08",
+  "summary": "To address this gap, we propose a query-conditioned demand-aware visual-token transmission framework for multi-user wireless-edge VLM inference.",
+  "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.19141",
+  "authors": [
+   "Sijin Zhou",
+   "Wei Feng",
+   "Zhuang Qi",
+   "Zhonghua Wang",
+   "Lie Ju",
+   "Mehrtash Harandi",
+   "Zongyuan Ge"
+  ],
+  "code": "https://github.com/Maplesflower/CLASP-AAAI27",
+  "date": "2026-12-07",
+  "summary": "We propose CLASP (Codebook-Locality-Aware Salience Pruning), a training-free selector that instead reads the multimodal projector, the only visual component that medical training updates.",
+  "title": "CLASP: Codebook-Locality-Aware Salience Pruning of Visual Tokens for Medical Vision-Language Models",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.10406",
+  "authors": [
+   "Huawei Ji",
+   "Junran Zhang",
+   "Baixi Chen",
+   "Yuanhao Sun",
+   "Cheng Deng",
+   "Jiaxin Ding",
+   "Luoyi Fu",
+   "Xinbing Wang"
+  ],
+  "code": "https://github.com/JHW5981/RLTR",
+  "date": "2026-12-07",
+  "summary": "To address these limitations, we propose Reinforcement Learning for Token Reduction (RLTR), which learns token selection directly from feedback provided by the frozen target VLM.",
+  "title": "Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.10361",
+  "authors": [
+   "Jaehoon Lee",
+   "Mingi Jung",
+   "Eunji Kim",
+   "Sungroh Yoon"
+  ],
+  "code": "",
+  "date": "2026-12-07",
+  "summary": "Based on this insight, we introduce ReCaP, a training-free framework that integrates query relevance with query-agnostic visual saliency according to an empirically calibrated reliability score.",
+  "title": "How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.09590",
+  "authors": [
+   "Minne A. Schalekamp",
+   "Alexander van der Werff",
+   "Maruf A. Dhali"
+  ],
+  "code": "",
+  "date": "2026-12-06",
+  "summary": "Unmanned Aerial Vehicles (UAVs) increasingly depend on advanced autonomy, which requires robust perception and reasoning about their environment.",
+  "title": "UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.09375",
+  "authors": [
+   "Yikang Ding",
+   "Yongsen Mao",
+   "Zhehan Tan",
+   "Yudong Liu",
+   "Hao Jiang",
+   "Huafeng Shi",
+   "Xu Yang",
+   "Xiaoqiang Liu",
+   "Guoxin Zhang",
+   "Yuan Liu",
+   "Pengfei Wan"
+  ],
+  "code": "https://github.com/KlingAIResearch/VCompactor",
+  "date": "2026-12-06",
+  "summary": "We therefore introduce VCompactor, a learnable compactor that maps dense visual features to a configurable number of compact tokens for a frozen VLM.",
+  "title": "VCompactor: Learning Compact Vision Tokens for Frozen VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.08889",
+  "authors": [
+   "Nihao Niu",
+   "Jingyuan Zhang",
+   "Muyun Wu",
+   "ZhiYe Yong",
+   "Ke Xu"
+  ],
+  "code": "https://github.com/ACmachine/register-guided-context-scoring",
+  "date": "2026-12-05",
+  "summary": "We term this limitation scoring-stage context blindness and propose Register-Guided Context Scoring, which evaluates every token against an external reference frame.",
+  "title": "Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.06846",
+  "authors": [
+   "Yunfeng Fan",
+   "Zien Wang",
+   "Jinqiang Cui",
+   "Wenchao Xu",
+   "Jiankun Yang"
+  ],
+  "code": "https://github.com/fanyunfeng-bit/SMVP",
+  "date": "2026-12-04",
+  "summary": "To address them, we propose Spatial Multi-View Pruning (SMVP), which prunes over the joint token pool of all views to preserve spatial-support tokens, termed anchors, while eliminating cross-view redundancy.",
+  "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.06109",
+  "authors": [
+   "Sihang Zhao",
+   "Chengjie Jiang",
+   "Jing Li",
+   "Yunqi Zhou",
+   "Jiafeng Yan",
+   "Jonathan Li"
+  ],
+  "code": "https://github.com/sihang-ok/RSPrune.git",
+  "date": "2026-12-03",
+  "summary": "Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer.",
+  "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.05634",
+  "authors": [
+   "Qianlong Yang",
+   "Xiaozhen Qiao",
+   "Ziheng Jiao",
+   "Yanlun Peng",
+   "Qian Zhou",
+   "Hongyuan Zhang",
+   "Xianda Guo"
+  ],
+  "code": "https://github.com/msls38/DriveSink",
+  "date": "2026-12-03",
+  "summary": "Motivated by this observation, we propose DriveSink, a visual token compression framework that separates token selection from information compensation.",
+  "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+  "venue": "AAAI 2027"
+ },
+ {
+  "arxiv": "2612.05432",
+  "authors": [
+   "Soohwan So",
+   "Hongyeob Kim",
+   "Inpyo Song",
+   "Jangwon Lee",
+   "Sungeun Hong"
+  ],
+  "code": "",
+  "date": "2026-12-03",
+  "summary": "We propose AnoPrune, a training-free token pruning method that keeps the query-image tokens deviating most from a memory of normal features.",
+  "title": "AnoPrune: Training-Free Normality-Guided Token Pruning for Industrial Anomaly QA",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.01766",
+  "authors": [
+   "Syed Ahad",
+   "Safi Haider Rizvi",
+   "Muhammad Rizwan Tahir",
+   "Muhammad Mansoor Baig"
+  ],
+  "code": "",
+  "date": "2026-12-01",
+  "summary": "We find that a published efficiency number is a measurement of one implementation, on one machine, at one moment: the same unpruned model measured in different containers on a rented A100 varied 2.7x in end-to-end latency.",
+  "title": "Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.01178",
+  "authors": [
+   "Kahyeon Kim",
+   "Byeonggeuk Lim",
+   "YoungBin Kim"
+  ],
+  "code": "",
+  "date": "2026-12-01",
+  "summary": "We study this from an evidence-centric perspective by aligning retained tokens with scene-graph, OCR, and object annotations.",
+  "title": "Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs",
+  "venue": "EACL 2027"
+ },
+ {
+  "arxiv": "2612.00844",
+  "authors": [
+   "Xia Guo",
+   "Huilong Pi"
+  ],
+  "code": "",
+  "date": "2026-12-01",
+  "summary": "We propose StandIn, in which each kept token, chosen by coverage-based selection, stands in for the tokens it replaces: it stays at its original position and inherits their attention mass through a log-mass logit bias, calibrated without labels on 100 unlabeled images.",
+  "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.39210",
+  "authors": [
+   "Nitish Shukla",
+   "Nhat-Tan Bui",
+   "Surgan Jandial",
+   "Arun Ross"
+  ],
+  "code": "",
+  "date": "2026-11-29",
+  "summary": "We find that question-to-visual attention provides weak object localization in early layers and becomes more informative in later layers.",
+  "title": "CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.36290",
+  "authors": [
+   "Guanxi Lu",
+   "Young D. Kwon",
+   "Miles Williams",
+   "Stylianos I. Venieris"
+  ],
+  "code": "",
+  "date": "2026-11-26",
+  "summary": "We present SpecGUI, a training-free, plug-and-play framework that co-designs speculative decoding and visual token pruning for efficient GUI agent inference.",
+  "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.36226",
+  "authors": [
+   "Bairui Li",
+   "Xinyu Wei",
+   "Xuyang Liu",
+   "Jinrui Zhang",
+   "Zhiyuan Qi",
+   "Zeqing Wang",
+   "Wentong Li",
+   "Lei Zhang"
+  ],
+  "code": "",
+  "date": "2026-11-26",
+  "summary": "We propose Sparsity-Adaptive Mixture-of-Depth (SA-MoD), a single-stage post-training framework that progressively learns content-adaptive, layer-wise visual token routing through a dense-to-sparse transition, by integrating The Parameterized Thresholding Mechanism, RouterNorm, and Density-aware Regularization.",
+  "title": "Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.29489",
+  "authors": [
+   "Xixi Jiang",
+   "Pingcheng Dong",
+   "Chen Yang",
+   "Xin Yang",
+   "Kwang-Ting Cheng"
+  ],
+  "code": "",
+  "date": "2026-11-22",
+  "summary": "To reduce both errors, we propose CAR (Coverage selection and Attention Reallocation), a token pruning framework that restores attention share while maintaining information.",
+  "title": "CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.29327",
+  "authors": [
+   "Haozhe Zhao",
+   "Junxiang Zhang",
+   "Junxin Wang",
+   "Yuan Ge",
+   "Xiangchen Song",
+   "Dingyang Zhang",
+   "JingBo Zhu",
+   "Tong Xiao"
+  ],
+  "code": "",
+  "date": "2026-11-22",
+  "summary": "Building on this observation, we propose FP-Prune, a training-free visual token pruning method that iteratively removes tokens with low information gain to preserve as much complementary visual information as possible.",
+  "title": "FP-Prune: Rethinking Visual Token Pruning from an Information Gain Perspective",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.27064",
+  "authors": [
+   "Chris Gu",
+   "Marco Andono Sie",
+   "Nathan Zhou",
+   "Christopher Potts",
+   "Julie Kallini"
+  ],
+  "code": "",
+  "date": "2026-11-20",
+  "summary": "We argue that DTM is a general token deletion framework rather than a byte-level technique, and extend it to the vision modality and to decoder-only models.",
+  "title": "Dynamic Token Merging for Efficient Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.28124",
+  "authors": [
+   "Bangfeng Yan",
+   "Chaoning Zhang",
+   "Yuanhao Liu",
+   "Pengcheng Zheng",
+   "Mengyuan Li",
+   "Wei Dong",
+   "Sheng Zheng",
+   "Yang Yang"
+  ],
+  "code": "",
+  "date": "2026-11-18",
+  "summary": "In this paper, we propose ReMiC, a training-free, representation-driven token pruning framework based on minimax hierarchical clustering.",
+  "title": "ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.22728",
+  "authors": [
+   "Weizhong Huang",
+   "Zhicheng Liu",
+   "Yan Zhang",
+   "Fei Chao",
+   "Xiawu Zheng",
+   "Liujuan Cao"
+  ],
+  "code": "",
+  "date": "2026-11-17",
+  "summary": "We propose LoopZip, a training-free visual token compression algorithm addressing both issues.",
+  "title": "LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.22472",
+  "authors": [
+   "Yanchao Li",
+   "Jiaqing Xie",
+   "Ben Gao",
+   "Yusu Zhang",
+   "Beilun Wang",
+   "Yanbo Wang",
+   "Xiaohua Xu",
+   "Zhongyu Huang",
+   "Tianfan Fu",
+   "Nanqing Dong"
+  ],
+  "code": "https://github.com/LiZaiyuan0619/PRUDENT",
+  "date": "2026-11-17",
+  "summary": "We propose PRUDENT, which first answers with about half the budget and spends the saved tokens on re-answering the disagreeing questions at twice the budget.",
+  "title": "Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.20505",
+  "authors": [
+   "Chaehee Song",
+   "Seokil Ham",
+   "KiHyun Seol",
+   "Jihyun Lee",
+   "Yubin Choi",
+   "Changick Kim"
+  ],
+  "code": "",
+  "date": "2026-11-16",
+  "summary": "We analyze token selection under semantics-preserving perturbations and across representative pruning criteria, revealing two limitations.",
+  "title": "How Reliable Is Visual Token Selection? Rethinking Pruning in Multimodal LLMs",
+  "venue": "EACL 2027"
+ },
+ {
+  "arxiv": "2611.20006",
+  "authors": [
+   "Yuxuan Wang",
+   "Guangxiang Zhao",
+   "Yuxuan Tian",
+   "Yahui Han",
+   "Xinyu Tan",
+   "Feiyu Wang",
+   "Zongwei Lv",
+   "Xiangzheng Zhang",
+   "Lin Sun",
+   "Tong Yang"
+  ],
+  "code": "",
+  "date": "2026-11-15",
+  "summary": "In this paper, we propose Glance-ETD, a two-stage token reduction framework guided by a lightweight question-conditioned scorer.",
+  "title": "Glance, then Select: Evidence-Tempered Visual Token Selection for Extremely Compressed Multimodal LLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.19745",
+  "authors": [
+   "Yikang Qiao",
+   "Jianye Zeng",
+   "Duan Huang",
+   "Ziying Song"
+  ],
+  "code": "",
+  "date": "2026-11-15",
+  "summary": "We introduce TIVS (Token Identity Versus Statistics), a training-free intervention framework that separately studies sequence permutation, token retention, numerical precision, and statistical replacement under controlled conditions.",
+  "title": "TIVS: Mapping the Sensitivity Landscape of Visual Token Transformations in MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.15069",
+  "authors": [
+   "Jingyuan Zhang",
+   "Nihao Niu",
+   "Xinyang Lv",
+   "Beibei Han",
+   "Xiaoyun Wang",
+   "Yanning Hou",
+   "Ke Xu"
+  ],
+  "code": "",
+  "date": "2026-11-11",
+  "summary": "We propose DiFiT (Distribution-Fidelity-guided Token pruning) to learn discrete selection from reference answers and full-token response distributions.",
+  "title": "DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.14469",
+  "authors": [
+   "Guorui Lu",
+   "Qinyu Chen"
+  ],
+  "code": "",
+  "date": "2026-11-10",
+  "summary": "Based on this observation, we propose C^2-Routing, which adaptively selects cropping or compression according to the input image and question.",
+  "title": "C^2-Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.06047",
+  "authors": [
+   "Dongjin Lee",
+   "Eunju Lee",
+   "Jinhee Jang",
+   "Yoonji Lee",
+   "Youngbin Kim"
+  ],
+  "code": "",
+  "date": "2026-11-04",
+  "summary": "Motivated by this gap, we propose Relation and Information Aware Pruning (RI-Prune), a training-free, attention-free pre-decoder selector for multi-image visual token pruning.",
+  "title": "RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.06854",
+  "authors": [
+   "Pranjal Aggarwal",
+   "Sean Welleck"
+  ],
+  "code": "",
+  "date": "2026-11-04",
+  "summary": "Building on this observation, we introduce Visual Token Routing (VTR), a joint training framework for learning sparse visual representations that preserve the information needed for action prediction.",
+  "title": "Visual Token Routing: Learning to keep tokens that matter",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.04537",
+  "authors": [
+   "Zihao Qi",
+   "Zhibo Zhang",
+   "Miaoxin Zhang",
+   "Jincheng Cai",
+   "Zengqiang Yan"
+  ],
+  "code": "",
+  "date": "2026-11-03",
+  "summary": "Based on this observation, we propose BtsPruner, a training-free role-aware visual token pruning framework that preserves complementary token roles under a fixed budget.",
+  "title": "BtsPruner: Role-Aware Visual Token Pruning for Large Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.00351",
+  "authors": [
+   "Nitish Shukla",
+   "Surgan Jandial",
+   "Nhat-Tan Bui",
+   "Arun Ross"
+  ],
+  "code": "https://github.com/nitishshukla86/SIEVE",
+  "date": "2026-10-30",
+  "summary": "We propose SIEVE, a training-free, single-pass framework that jointly allocates visual tokens across images and decoder depth.",
+  "title": "SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.38303",
+  "authors": [
+   "Intaek Shin",
+   "Geuntaek Lim",
+   "Sungjune Park",
+   "Yukyung Choi"
+  ],
+  "code": "https://github.com/sejong-rcv/ST-Pruner",
+  "date": "2026-10-28",
+  "summary": "We therefore propose ST-Pruner (Spectral-Textual Pruner), a training-free framework for pre-LLM visual-token selection.",
+  "title": "Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance",
+  "venue": "WACV 2027"
+ },
+ {
+  "arxiv": "2610.36986",
+  "authors": [
+   "Rinyoichi Takezoe",
+   "Yaqian Li",
+   "Weiren Wang",
+   "Zihao Bo",
+   "Huihong Shi",
+   "Anzhou Hou",
+   "Mo Guang",
+   "Jiale Yan",
+   "Kaiwen Long"
+  ],
+  "code": "",
+  "date": "2026-10-27",
+  "summary": "To address these challenges, we propose LearnPrunerV2, which extends the previous two-stage heuristic framework (LearnPruner) into a fully learnable architecture.",
+  "title": "LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models",
+  "venue": "ACM Multimedia 2026"
+ },
+ {
+  "arxiv": "2610.36671",
+  "authors": [
+   "Donghyeon Cho",
+   "Joowon Kim",
+   "Seungho Shin",
+   "Eunho Yang"
+  ],
+  "code": "",
+  "date": "2026-10-27",
+  "summary": "We therefore propose LOWN, a decoding method that decides at every step whether to process the image and how many tokens to unmask.",
+  "title": "Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.35489",
+  "authors": [
+   "Zhengxin Li",
+   "Chongzhen Tian",
+   "Hui Yuan",
+   "Hao Liu",
+   "Sam Kwong"
+  ],
+  "code": "https://github.com/yuanhui0325/TP-JSCC",
+  "date": "2026-10-26",
+  "summary": "To address this, we propose TP-JSCC, an efficient token pruning and joint source-channel coding method for LVLMs-based 3D-VQA in Cloud-Edge Collaboration.",
+  "title": "TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.34545",
+  "authors": [
+   "Isaac",
+   "Li"
+  ],
+  "code": "https://github.com/IsaacLi74/VTC-AUDIT",
+  "date": "2026-10-25",
+  "summary": "We introduce VTC-AUDIT, which estimates this incremental risk only on pairs where the full model is correct on both images and the compressed model is correct on the clean image.",
+  "title": "VTC-AUDIT: An Interventional Reliability Audit for Visual-Token Compression under Paired Image Shifts",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.33688",
+  "authors": [
+   "Peiran Yin",
+   "Hao Wu",
+   "Zihao Yang",
+   "Haozhe Hu",
+   "Xudong Wang",
+   "Xiaoyu Shen"
+  ],
+  "code": "",
+  "date": "2026-10-24",
+  "summary": "For joint compression, we find that the vision encoder, not the LLM, dominates prefill time in native-resolution MLLMs, so where tokens are removed matters more than how many: keeping 40% of tokens at the encoder runs faster than keeping 10% at the projector.",
+  "title": "Rescuing Your Pruning: Rethinking Visual Token Pruning and Post-Training Recovery in MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.33215",
+  "authors": [
+   "Harshithanjani Athi",
+   "Sravan Kumar Ankireddy",
+   "Jianzhong Charlie Zhang",
+   "Hyeji Kim"
+  ],
+  "code": "",
+  "date": "2026-10-23",
+  "summary": "Motivated by this observation, we propose Query-Vision Decomposition (QViD), a novel training-free query-aware visual token pruning method that exploits this structure.",
+  "title": "Vision Token Pruning via Query-Vision Interaction Decomposition",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "arxiv": "2610.31574",
+  "authors": [
+   "Sihan Yang",
+   "Jie Huang",
+   "Hanxuan Li",
+   "Yifan Guo",
+   "Weigao Sun",
+   "Yiran Zhong",
+   "Weiyang Liu"
+  ],
+  "code": "",
+  "date": "2026-10-22",
+  "summary": "We revisit sequence compression through the lens of test-time regression: input tokens define a regression problem whose fitted coefficients form the compressed representation.",
+  "title": "Rethinking Sequence Compression with Test-time Regression",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.25005",
+  "authors": [
+   "Guangzong Si",
+   "Dong Wang",
+   "Yifan Yu",
+   "Miao Liu",
+   "Panwang Pan",
+   "Wentao Zhu"
+  ],
+  "code": "",
+  "date": "2026-10-18",
+  "summary": "Motivated by this finding, we propose ReTrace, a backtracking-aware compression framework that introduces a dormant token state.",
+  "title": "ReTrace: Visual Backtracking for Efficient Multimodal Large Language Models",
+  "venue": "EMNLP 2026"
+ },
+ {
+  "arxiv": "2610.24740",
+  "authors": [
+   "Geng Li",
+   "Guohao Chen",
+   "Shilin Shan",
+   "Jianfei Yang"
+  ],
+  "code": "",
+  "date": "2026-10-17",
+  "summary": "We introduce PAA-Bench, a plug-and-play evaluation framework for existing benchmarks, to evaluate whether pruning succeeds through meaningful token selection and whether this success translates into real speedup.",
+  "title": "Are We Evaluating VLM Token Pruning Right? Looking Beyond Accuracy and Token Count",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.24102",
+  "authors": [
+   "Luther Wei",
+   "Ling Zou",
+   "Kang-Yang Huang",
+   "Yu-Syuan Xu",
+   "Wen-Huang Cheng"
+  ],
+  "code": "",
+  "date": "2026-10-16",
+  "summary": "To address this, we propose a training-free, hierarchical token pruning framework that utilizes query guidance prior to executing any LLM blocks.",
+  "title": "Hierarchical and Query-Aware Visual Token Pruning for High-Resolution LVLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.23324",
+  "authors": [
+   "Eunju Park",
+   "Uiwon Hwang"
+  ],
+  "code": "https://github.com/pej0918/CatchUp",
+  "date": "2026-10-16",
+  "summary": "We propose CatchUp, a training-free framework combining reversible visual-token routing with Local Transition Correction (LTC).",
+  "title": "CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models",
+  "venue": "WACV 2027"
+ },
+ {
+  "arxiv": "2610.24005",
+  "authors": [
+   "Lei Tian",
+   "Chunzheng Zhu",
+   "Kai Wu",
+   "Yifan Zhang",
+   "Haihua Yang"
+  ],
+  "code": "",
+  "date": "2026-10-15",
+  "summary": "To close this gap, we introduce an analysis pipeline centered on token discriminability and cross-dimensional heterogeneous redundancy, revealing that (i) redundancy is distributed independently and heterogeneously along height and width axes, and (ii) early-layer visual tokens are indiscriminable and uniformly redundant.",
+  "title": "PACE: Pareto-Adaptive Compression for Efficient Native MLLMs",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "arxiv": "2610.22751",
+  "authors": [
+   "Mengchen Fan",
+   "Qizhen Lan",
+   "Xi Xiao",
+   "Lin Zhao",
+   "Liang He",
+   "Tianyang Wang",
+   "Xiaoqian Jiang",
+   "Pulin Che",
+   "Baocheng Geng"
+  ],
+  "code": "",
+  "date": "2026-10-15",
+  "summary": "To this end, we propose Subspace-Transition Token Pruning (\\method), which estimates each token's spectral support from principal component space and constructs a compact representation subspace.",
+  "title": "MedSTP: Preserving Subspace and Transition Evidence for Medical VQA Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.20390",
+  "authors": [
+   "Shuo Wang",
+   "Sifan Zhou",
+   "Xiaobo Wang",
+   "Tianyu Fu",
+   "Chenxu Zhao",
+   "Anyang Su",
+   "Hanning Wang",
+   "Ping Jiang",
+   "Minghui Wu"
+  ],
+  "code": "",
+  "date": "2026-10-14",
+  "summary": "In this work, we propose STP-GUI (Spatially-aware Token Pruning for GUI agents), a query-guided token pruning framework that preserves fine-grained instruction-conditioned token scoring while performing spatially coherent window-level selection under aggressive token reduction.",
+  "title": "STP-GUI: Spatially-Aware Token Pruning for Efficient Web-GUI Agents",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.23974",
+  "authors": [
+   "Janghoon Cho",
+   "Shubhankar Borse",
+   "Reza Pourreza",
+   "Juntae Lee",
+   "Jihwan Bang",
+   "Munawar Hayat",
+   "Fatih Porikli"
+  ],
+  "code": "",
+  "date": "2026-10-13",
+  "summary": "Motivated by the conceptual monotonicity and diminishing returns of adding visual evidence, we construct nested subsets greedily and introduce QA mini-batch greedy (QA-MBG), which estimates token marginal gains from randomly sampled QA components at each step.",
+  "title": "How Much Can We Prune? Exploring the Performance Limits of Visual Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.18858",
+  "authors": [
+   "Aimon Rahman",
+   "Joymallya Chakraborty",
+   "Vidit Bansal",
+   "Abhishek Dan"
+  ],
+  "code": "",
+  "date": "2026-10-13",
+  "summary": "To this end, we propose mmVB, a lightweight plug-and-play module that assigns query-conditioned per-image token budgets via cross-image context, adding only 1.6M trainable parameters while reducing visual input tokens by 9x.",
+  "title": "Visual Tokens on Demand: Visual Budgeting for Scalable and Efficient Multi-Image Reasoning in Multimodal LLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.18399",
+  "authors": [
+   "Peiran Yin",
+   "Hao Wu",
+   "Zihao Yang",
+   "Fengyu Zhou",
+   "Yijuan Liang",
+   "Haozhe Hu",
+   "Xudong Wang",
+   "Wei Zhang",
+   "Xiaoyu Shen"
+  ],
+  "code": "https://github.com/EIT-NLP/Bifocal",
+  "date": "2026-10-13",
+  "summary": "To address these limitations, we propose Bifocal, a training-free, two-stage pruning method built on a mixed-granularity framework.",
+  "title": "Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.17853",
+  "authors": [
+   "Haolan Wei",
+   "Jiahui Wang",
+   "Junli Zha",
+   "Xinkai Lu",
+   "Yunxiao Zou",
+   "Chao Zhou",
+   "Xiang Song"
+  ],
+  "code": "",
+  "date": "2026-10-13",
+  "summary": "To mitigate this, we propose DVTR-KD, a knowledge distillation framework based on Dense Visual Token Reconstruction, which reconstructs the teacher's dense visual tokens from the student's compressed tokens.",
+  "title": "DVTR-KD: Distilling Vision-Language Models via Intermediate Visual Token Reconstruction",
+  "venue": ""
+ },
+ {
+  "arxiv": "2611.00058",
+  "authors": [
+   "Pengcheng Zheng",
+   "Chaoning Zhang",
+   "Ya Wen",
+   "Jiaxin Huang",
+   "Jiaquan Zhang",
+   "Caiyan Qin",
+   "Kuien Liu",
+   "Sheng Zheng",
+   "Pietro Liò",
+   "Yang Yang"
+  ],
+  "code": "",
+  "date": "2026-10-12",
+  "summary": "To address this issue, we propose CAPruner, a causality-driven visual token reduction framework that formulates token importance in terms of controlled model-internal interventions.",
+  "title": "Beyond Correlation: Causality-Driven Visual Token Reduction for MLLMs via Counterfactual Intervention",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.16615",
+  "authors": [
+   "Yihang Huang",
+   "Peisong Wen",
+   "Chenhao Zhou",
+   "Difu Feng",
+   "Qianqian Xu"
+  ],
+  "code": "",
+  "date": "2026-10-12",
+  "summary": "Based on these observations, we propose SAVER, a framework for Sample-Aware relevance-diversity balanced Visual tokEn Reduction.",
+  "title": "When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.13858",
+  "authors": [
+   "Magdalena Trędowicz",
+   "Aleksandra Nowak",
+   "Tomasz Steifer",
+   "Łukasz Struski",
+   "Szymon Płotka",
+   "Jacek Tabor"
+  ],
+  "code": "",
+  "date": "2026-10-09",
+  "summary": "We introduce LapMerge, a differentiable merging operator that resolves this trade-off for ordered sequences: a learned mass distribution partitions the sequence into exactly N equal-mass segments under a Laplace-kernel density, and prefix/suffix scans aggregate each segment, so both the forward and the backward pass run in O(M+N) time.",
+  "title": "LapMerge: Differentiable Exact-Budget Token Merging in Linear Time",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.13263",
+  "authors": [
+   "Xiaoyang Ma",
+   "Chi Wang",
+   "Hong Sun"
+  ],
+  "code": "https://github.com/Bob0817912/SheafPrune_ICLR_2027",
+  "date": "2026-10-09",
+  "summary": "We study support-constrained propagation with node-degree correction.",
+  "title": "SheafPrune: Sheaf-Guided Graph Propagation for Visual Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.13035",
+  "authors": [
+   "Yongxin Zheng",
+   "Hao Wu",
+   "Fang Li",
+   "Hu Fu",
+   "Peiran Yin",
+   "Xudong Wang",
+   "Haozhe Hu",
+   "Xinghao Chen",
+   "Yunpu Ma",
+   "Wei Zhang",
+   "Xiaoyu Shen"
+  ],
+  "code": "https://github.com/EIT-NLP/GeoGR",
+  "date": "2026-10-09",
+  "summary": "We propose GeoGR, a two-stage framework that jointly compresses scene representations and visual computation.",
+  "title": "GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.11251",
+  "authors": [
+   "Hao Jiang",
+   "Yiru Mao",
+   "Tianpeng Bu",
+   "Hao Zhou",
+   "Hongtao Duan",
+   "Wang Jing",
+   "Bowen Xu",
+   "Xin Chen",
+   "Lulu Hu",
+   "Bin Yang",
+   "Yongliang Tao",
+   "Minying Zhang"
+  ],
+  "code": "https://github.com/alibaba/EfficientRL",
+  "date": "2026-10-08",
+  "summary": "To this end, we propose V-CoLA, an efficient training-free token compression framework specifically designed for linear attention.",
+  "title": "V-CoLA: Vision Token Compression with Linear Attention",
+  "venue": "EMNLP 2026"
+ },
+ {
+  "arxiv": "2610.09703",
+  "authors": [
+   "Shuailong Wang",
+   "Xinyu Lyu",
+   "Shengming Yuan",
+   "Jingkuan Song",
+   "Heng Tao Shen",
+   "Lianli Gao"
+  ],
+  "code": "",
+  "date": "2026-10-07",
+  "summary": "In this work, we present the first comprehensive safety evaluation of Token-Pruning mechanisms and find that: most pruning strategies significantly degrade safety as pruning ratios increase, whereas Query-based Compression shows the opposite, with extreme pruning (up to 99.8%), unexpectedly improves model safety.",
+  "title": "Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs",
+  "venue": "ICML 2026"
+ },
+ {
+  "arxiv": "2610.09252",
+  "authors": [
+   "Seyoung Jeong",
+   "Jong Pil Yun",
+   "Sang Jun Lee"
+  ],
+  "code": "",
+  "date": "2026-10-07",
+  "summary": "To address this limitation, we propose ReFIT, an instruction-guided visual token reduction framework for efficient LVLM inference.",
+  "title": "Adaptive Visual Token Reduction for Accelerated Image Understanding",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.08341",
+  "authors": [
+   "Shuo Yang",
+   "Changbai Li",
+   "Linlin Yang",
+   "Huobin Tan",
+   "Rongyu Chen",
+   "Tongfei Chen",
+   "Tian Wang",
+   "Sheng Xu",
+   "Baochang Zhang"
+  ],
+  "code": "",
+  "date": "2026-10-06",
+  "summary": "Accordingly, for the implementation, we propose DIPrune, a rank-based framework that employs a dual importance scoring mechanism to jointly optimize intra-layer static feature saliency and inter-layer dynamic semantic evolution.",
+  "title": "DIPrune: Task-Aware Token Pruning with Dual Importance for Efficient Multimodal Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.07758",
+  "authors": [
+   "Hyeongheon Cha",
+   "Hyungjun Yoon",
+   "Sung-Ju Lee"
+  ],
+  "code": "https://github.com/chahh9808/LaterIsBetter",
+  "date": "2026-10-06",
+  "summary": "Concretely, we introduce a one-parameter late-concentrated power-law schedule that consistently improves out-of-distribution accuracy over flat at no extra inference cost.",
+  "title": "Later Is Better: Token Reduction for ViTs Under Distribution Shift",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.03389",
+  "authors": [
+   "Rahul Chowdhury",
+   "Timothy A Rupprecht",
+   "Xuan Shen",
+   "Shaoyi Huang",
+   "Pu Zhao",
+   "Yanzhi Wang"
+  ],
+  "code": "",
+  "date": "2026-10-02",
+  "summary": "We introduce Patch-to-Prune (P2P), inspired by Mechanistic Interpretability, a training-free framework that converts activation patching from a diagnostic tool into an inference-time computation bypass.",
+  "title": "From Patching to Pruning Visual Computation in Vision Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2610.01434",
+  "authors": [
+   "Xudong Wang",
+   "Hao Wu",
+   "Haozhe Hu",
+   "Peiran Yin",
+   "Xinghao Chen",
+   "Yunpu Ma",
+   "Wei Zhang",
+   "Xiaoyu Shen"
+  ],
+  "code": "https://github.com/EIT-NLP/MWOP",
+  "date": "2026-10-01",
+  "summary": "Based on these findings, we propose Modality-aware Width-wise Operation Pruning (MWOP), which independently prunes visual-to-visual (V2V), text-to-visual (T2V), and text-to-text (T2T) attention paths within each layer, and separately selects FFN channels for visual and textual inputs.",
+  "title": "MWOP: Modality-aware Width-wise Operation Pruning for Efficient MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.39134",
+  "authors": [
+   "Shilinlu Yan",
+   "Bowen Chen",
+   "Yuechen Zhang",
+   "Zhenhong Zhou",
+   "Li Sun",
+   "Sen Su"
+  ],
+  "code": "",
+  "date": "2026-09-30",
+  "summary": "We propose Feature-Aware Token Attack (FATA), which couples attention suppression with cosine-based feature preservation on a fixed set of salient clean-image tokens.",
+  "title": "Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.37581",
+  "authors": [
+   "Jing Wang",
+   "Zhiping Wu",
+   "Dongdong Ren",
+   "Youfang Han",
+   "Wei Zhao",
+   "Wenbin Li"
+  ],
+  "code": "",
+  "date": "2026-09-29",
+  "summary": "Motivated by these findings, we propose TReVS, a training-free framework that combines textual relevance with vision-encoder saliency for pre-LLM pruning and leverages high-variance attention heads to remove task-irrelevant tokens at shallow-to-intermediate layers of the LLM.",
+  "title": "TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.36916",
+  "authors": [
+   "Weixuan Li",
+   "Zikun Zhou",
+   "Xinyi Zhuang",
+   "Xinyan Guo",
+   "Rui Tian",
+   "Chuyao Zhang",
+   "Lin Gao"
+  ],
+  "code": "https://github.com/liweixuan-hitsz/MSDG-Prune",
+  "date": "2026-09-29",
+  "summary": "Building on these findings, we propose MSDG-Prune, a training-free method that uses update magnitudes and directions to preserve salient and diverse visual information.",
+  "title": "Representation Dynamics Reveal Semantic Saliency and Similarity for Visual Token Pruning in MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.35232",
+  "authors": [
+   "Rui Zhong",
+   "Yu Li",
+   "Zheyu Yan",
+   "Cheng Zhuo"
+  ],
+  "code": "https://github.com/zrrraa/Braco",
+  "date": "2026-09-28",
+  "summary": "Guided by these objectives, we design Braco, a lightweight four-step coder that combines transform-basis truncation, input-independent basis-coordinate embeddings, budget-dependent orthogonal re-parameterization, and learned spatial residual tokens from lightweight pooling.",
+  "title": "Beyond Selection: Token Parameterization for Extreme Visual Token Compression",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "arxiv": "2609.35069",
+  "authors": [
+   "Seongtae Hong",
+   "Youngjoon Jang",
+   "Jungseob Lee",
+   "Hyeonseok Moon",
+   "Heuiseok Lim"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "We introduce RenderRank, a reranker that learns query-dependent relevance scoring from compressed visual document representations instead of the text token sequences used by conventional text-based rerankers.",
+  "title": "RenderRank: Learning to Rerank Text with Compressed Visual Tokens",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.35002",
+  "authors": [
+   "Qiankun Li",
+   "Yuechen Zhang",
+   "Bowen Chen",
+   "Shilinlu Yan",
+   "Zhenhong Zhou",
+   "Kun Wang",
+   "Li Sun"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "Motivated by these findings, we propose CIRA, a Compression-Induced Risk Attack for Large Vision-Language Models.",
+  "title": "Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34977",
+  "authors": [
+   "Tianxiang Chen",
+   "Zhentao Tan",
+   "Zi Ye",
+   "Yue Wu",
+   "Xiaobing Tu",
+   "Jinkui Ren",
+   "Xiantao Zhang",
+   "Tao Gong",
+   "Qi Chu",
+   "Nenghai Yu",
+   "Xipeng Qiu",
+   "Jieping Ye"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "Building upon these discoveries, we propose SPIDER, a training-free framework that integrates multi-layer \\underlineSemantic visual token \\underlinePrun\\underlineIng with an a\\underlineDaptive sub-lay\\underlineER skipping mechanism.",
+  "title": "SPIDER: Multi-Layer Semantic Token Pruning and Adaptive Sub-Layer Skipping in Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34972",
+  "authors": [
+   "Jingdi lei",
+   "Junxian Li",
+   "Di Zhang",
+   "Zhanqiu Zhang",
+   "Yiwen Guo",
+   "Soujanya Poria"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "Motivated by these findings, we propose δ-Vision, which replaces repeated Transformer evolution of visual tokens with lightweight low-rank adapters that construct layer-wise visual memories while preserving all visual tokens for text retrieval.",
+  "title": "Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34942",
+  "authors": [
+   "Zhiqiang Xia",
+   "Yang Li",
+   "Xinyuan Zhang",
+   "Yuchen Liu",
+   "Haoyu Lu",
+   "Jiaming Xu",
+   "Runyu Shi",
+   "Ying Huang"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "We propose Task-Conditioned Resolution Routing (TCRR), which formulates visual compression as a task-conditioned decision and employs a lightweight cross-modal router that conditions backbone visual representations on textual semantics via feature-wise modulation and cross-attention to predict the minimal sufficient compression level per query.",
+  "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34867",
+  "authors": [
+   "Haizhao Jing",
+   "Zhenhao Shang",
+   "Haokui Zhang",
+   "Rong Xiao",
+   "Peng Wang"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "We revisit these designs and present P4Q, a practical co-design framework that jointly optimizes visual token pruning and low-bit quantization for efficient VLM inference.",
+  "title": "P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34861",
+  "authors": [
+   "Minchan Kang",
+   "Kyeonghye Park",
+   "Seoyoung Cho",
+   "Daeshik Kim",
+   "Yucheol Cho"
+  ],
+  "code": "https://github.com/kmc3661/DeFT",
+  "date": "2026-09-28",
+  "summary": "We find that applying textual guidance too early can limit its ability to identify answer-relevant visual regions, whereas text-to-visual attention becomes more informative at intermediate decoder depths.",
+  "title": "When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34558",
+  "authors": [
+   "Xu Li",
+   "Yuxuan Liang",
+   "Yi Zheng",
+   "Zhe Liu",
+   "Xiaolei Chen",
+   "Haotian Chen",
+   "Rui Zhu",
+   "Fan Shi",
+   "Xiangyang Xue"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "From this perspective, we propose ACPruner, a training-free visual token pruning framework for efficient LVLM inference.",
+  "title": "ACPruner: Visual Token Pruning as Biased Attention Coverage Maximization in LVLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34330",
+  "authors": [
+   "Tinghao Wang",
+   "Yichen Guo",
+   "Qizhe Zhang",
+   "Yuan Zhang",
+   "Weimin Ouyang",
+   "Rui Huang",
+   "Jiajun Cao",
+   "Sixiang Chen",
+   "Hao Jiang",
+   "Jixian Wu",
+   "Zheng Lu",
+   "Bofan Zhu",
+   "Renyuan Li",
+   "Shanghang Zhang"
+  ],
+  "code": "https://github.com/MAX-7237/MiCo",
+  "date": "2026-09-28",
+  "summary": "Multimodal large language models (MLLMs) have demonstrated impressive performance in multimodal understanding, but processing large numbers of visual tokens results in high computational costs.",
+  "title": "MiCo: Mutual Information Coverage Optimization through Semantic Erasure Modeling for Efficient MLLM Inference",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.34044",
+  "authors": [
+   "Ahmadreza Jeddi",
+   "Enming Zhang",
+   "Jasper Gerigk",
+   "Hakki Karaimer",
+   "Mozhgan Nasr Azadani",
+   "Jiayun Luo",
+   "Minh Ngoc Le",
+   "Gholamali Aminian",
+   "Hugo Buurmeijer",
+   "Yongchao Chen",
+   "Leonid Sigal",
+   "Igor Gilitschenski",
+   "Konstantinos G. Derpanis",
+   "Marco Pavone",
+   "Babak Taati"
+  ],
+  "code": "",
+  "date": "2026-09-28",
+  "summary": "Motivated by this observation, we introduce SCOPD, a sparse-context on-policy self-distillation framework in which a student generates reasoning trajectories from pruned visual tokens while a privileged full-context teacher supervises the same on-policy prefixes.",
+  "title": "SCOPD: Sparse-Context On-Policy Self-Distillation for Efficient Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.32353",
+  "authors": [
+   "Junxian Li",
+   "Ruixuan Yang",
+   "Tianao Zhang",
+   "Tiange Xu",
+   "Weisheng Dong",
+   "Yulun Zhang"
+  ],
+  "code": "https://github.com/Yrxxxxxxxx1007/LT-OPD",
+  "date": "2026-09-26",
+  "summary": "Based on this insight, we propose LT-OPD, a training framework for extreme visual-token reduction.",
+  "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.26484",
+  "authors": [
+   "Shengli He",
+   "Yongchao Liang",
+   "Roumeng He",
+   "Junjie Zeng",
+   "Jiyuan He",
+   "Xin Fang",
+   "Can Wu",
+   "Li Zheng"
+  ],
+  "code": "",
+  "date": "2026-09-22",
+  "summary": "Motivated by this perspective, we propose CoRePrune, a training-free two-stage framework.",
+  "title": "From Token Importance to Conditional Removability: Rethinking Visual Token Pruning in Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.25635",
+  "authors": [
+   "Shuo Zhang",
+   "Jintao Tong",
+   "Yixiong Zou",
+   "Yuhua Li",
+   "Ruixuan Li"
+  ],
+  "code": "https://github.com/Twilight03/STD",
+  "date": "2026-09-22",
+  "summary": "To address the misalignment between pruning strategies and network stages, we propose STD, a hierarchical token pruning framework that adapts token selection mechanisms to the functional role of each network stage.",
+  "title": "Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs",
+  "venue": "EMNLP 2026"
+ },
+ {
+  "arxiv": "2609.24894",
+  "authors": [
+   "Ali Kerem Bozkurt",
+   "Baris Cem Bakay",
+   "Ibrahim Kulac",
+   "Cigdem Gunduz-Demir",
+   "Erkut Erdem",
+   "Aykut Erdem"
+  ],
+  "code": "https://github.com/ali-kerem/SLICEChat",
+  "date": "2026-09-21",
+  "summary": "We introduce SLICEChat, a slide-level MLLM that integrates progressive token pruning within a hybrid Mamba--Transformer slide encoder.",
+  "title": "SLICEChat: Progressive In-Encoder Token Pruning for Whole-Slide Pathology Language Models",
+  "venue": "WACV 2027"
+ },
+ {
+  "arxiv": "2609.24485",
+  "authors": [
+   "Guangchuan Lv",
+   "Dianxing Shi",
+   "Dingjie Fu"
+  ],
+  "code": "",
+  "date": "2026-09-21",
+  "summary": "Based on these observations, we propose VPRune, a training-free pre-LLM pruning framework consisting of visual-only diversity selection, similarity-guided token recycling, and position-preserving restoration.",
+  "title": "VPRune: Efficient Training-free Pre-LLM Visual Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.23715",
+  "authors": [
+   "Yahong Wang",
+   "Zhangkai Ni",
+   "Juncheng Wu",
+   "Yuyin Zhou",
+   "Ying Wen",
+   "Lianghua He"
+  ],
+  "code": "",
+  "date": "2026-09-20",
+  "summary": "Based on this observation, we propose a layer-aware position embedding strategy, which switches to sparse position embeddings at grounding-sensitive layers while maintaining continuous position embeddings elsewhere.",
+  "title": "Layer-Aware Position Embeddings for Visual Token Pruning in Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.19990",
+  "authors": [
+   "Shengli He",
+   "Yongchao Liang",
+   "Roumeng He",
+   "Junjie Zeng",
+   "Jiyuan He",
+   "Can Wu",
+   "Li Zheng"
+  ],
+  "code": "",
+  "date": "2026-09-17",
+  "summary": "We introduce QCPruner, which makes both roles query-conditioned through bilateral utility weighting.",
+  "title": "QCPruner: Query-Conditioned Population Coverage for Visual Token Pruning",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.16841",
+  "authors": [
+   "Zhenbin Wang",
+   "Lei Zhang",
+   "Lituan Wang",
+   "Wei Huang",
+   "Yan Wang",
+   "Zhenwei Zhang"
+  ],
+  "code": "",
+  "date": "2026-09-15",
+  "summary": "We introduce StackTok, a training-free selector that treats query relevance as the objective and visual coverage as budget-calibrated support.",
+  "title": "StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.15671",
+  "authors": [
+   "Md Khalid Syfullah",
+   "Alvi Ataur Khalil"
+  ],
+  "code": "",
+  "date": "2026-09-14",
+  "summary": "We propose QPriv-VL, a question-guided, privacy-aware token-pruning framework for FL, SL, and USL that prunes visual tokens before transmission based on task utility and privacy sensitivity.",
+  "title": "Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.15131",
+  "authors": [
+   "Yuyao Sun",
+   "Tao Deng",
+   "Shuang Li",
+   "Deqing Wang"
+  ],
+  "code": "",
+  "date": "2026-09-14",
+  "summary": "Motivated by these observations, we propose AdaVSkip, which equips each layer with two lightweight routers that independently determine whether visual tokens pass through by or skip the self-attention and MLP modules.",
+  "title": "AdaVSkip: Adaptive Visual Token Skipping Across Layers For Efficient MLLMs Inference",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.13804",
+  "authors": [
+   "Hansen Zhang",
+   "Landi He",
+   "Mingde Yao",
+   "Lijian Xu"
+  ],
+  "code": "",
+  "date": "2026-09-12",
+  "summary": "In contrast, we propose StepPrune, which formulates visual-token pruning as an adaptive sequential decision process.",
+  "title": "StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.10346",
+  "authors": [
+   "Haiji Liang",
+   "Pengfei Zhou",
+   "Zhenglin Wan",
+   "Wei Wang",
+   "Yang You",
+   "Wangbo Zhao"
+  ],
+  "code": "",
+  "date": "2026-09-09",
+  "summary": "To harness this diversity, we propose VIP-Router, a lightweight VIsion Pruning Router that adaptively selects the pruning strategy predicted to be best suited to each input at a specified pruning level.",
+  "title": "Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.08345",
+  "authors": [
+   "Nhat-Tan Bui",
+   "Varshini Elangovan",
+   "Arun Reddy Anugu",
+   "Sreyas Mohan",
+   "Wei Ye",
+   "Dilin Wang",
+   "JQ Huang",
+   "Rakesh Ranjan",
+   "Aviral Chharia",
+   "Fernando De la Torre"
+  ],
+  "code": "",
+  "date": "2026-09-08",
+  "summary": "To this end, we introduce CoVeR, a deterministic, training-free token selection method based on 3D spatial coverage.",
+  "title": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.05916",
+  "authors": [
+   "Yichen Guo",
+   "Tinghao Wang",
+   "Qizhe Zhang",
+   "Lingbei Meng",
+   "Yuan Zhang",
+   "Jiajun Cao",
+   "Hao Jiang",
+   "Chenwei Wu",
+   "Jixian Wu",
+   "Sixiang Chen",
+   "Tao Luo",
+   "Hongyang Cheng",
+   "Kai Tang",
+   "Chenxi Li",
+   "Renyuan Li",
+   "Xiande Huang",
+   "Wenya Wang",
+   "Shanghang Zhang"
+  ],
+  "code": "https://github.com/EasonAI-5589/starpro",
+  "date": "2026-09-05",
+  "summary": "We therefore propose STAR-Pro (STage-Wise Adaptive Token Reduction with Progressive Refinement), a training-free two-stage framework.",
+  "title": "STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.03158",
+  "authors": [
+   "Qingchan Zhu",
+   "Weihang You",
+   "Hanqi Jiang",
+   "Changdi Yang",
+   "Tianming Liu",
+   "Geng Yuan"
+  ],
+  "code": "",
+  "date": "2026-09-02",
+  "summary": "We propose CoverPruner, a training-free pruner that asks the complementary demand-side question: after a token is removed, which surviving original token represents it for the target VLM?",
+  "title": "Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization",
+  "venue": "EMNLP 2026"
+ },
+ {
+  "arxiv": "2609.01224",
+  "authors": [
+   "Yuanyuan Jia",
+   "Shunpu Tang",
+   "Qianqian Yang"
+  ],
+  "code": "https://github.com/yuanyuanjia71-spec/S2Prune",
+  "date": "2026-09-01",
+  "summary": "Motivated by this, we propose S^2Prune, a training-free pruning method that preserves spatial coverage while adapting token density to local image structure.",
+  "title": "S^2Prune: Spatially Structured Visual Token Pruning for Multimodal Large Language Models",
+  "venue": ""
+ },
+ {
+  "arxiv": "2609.01004",
+  "authors": [
+   "Shiyu Li",
+   "Zi-Yuan Hu",
+   "Shijia Huang",
+   "Yanyang Li",
+   "Yiwu Zhong",
+   "Liwei Wang"
+  ],
+  "code": "https://github.com/LaVi-Lab/SinkPruner",
+  "date": "2026-09-01",
+  "summary": "Motivated by this observation, we propose SinkPruner, a training-free visual token pruning framework for efficient MLLM inference.",
+  "title": "SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models",
+  "venue": "EMNLP 2026"
+ },
+ {
+  "arxiv": "2609.00667",
+  "authors": [
+   "Siyi Liu",
+   "Hanjun Yang",
+   "Chenchen Zhang",
+   "Xiaorong Zhu",
+   "Xinyu Zuo",
+   "Lisheng Duan",
+   "Haijin Liang",
+   "Jin Ma",
+   "Junfu Pu",
+   "Yongqi Zhang"
+  ],
+  "code": "",
+  "date": "2026-09-01",
+  "summary": "We propose RaDiCal (Rank-Discriminative Calibration), a training-free framework that uses normalized attention entropy to decide when saliency can be trusted, fusing it with an attention-free rank-discriminative prior and selecting pruning layers from the same trust landscape.",
+  "title": "From Saliency to Discriminability: Rank-Preserving Visual Token Pruning for VLM Rerankers",
+  "venue": "EMNLP 2026"
+ }
+]
