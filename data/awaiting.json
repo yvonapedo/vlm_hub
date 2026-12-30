@@ -774,20 +774,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2610.33215",
-  "authors": [
-   "Harshithanjani Athi",
-   "Sravan Kumar Ankireddy",
-   "Jianzhong Charlie Zhang",
-   "Hyeji Kim"
-  ],
-  "code": "",
-  "date": "2026-10-23",
-  "summary": "Motivated by this observation, we propose Query-Vision Decomposition (QViD), a novel training-free query-aware visual token pruning method that exploits this structure.",
-  "title": "Vision Token Pruning via Query-Vision Interaction Decomposition",
-  "venue": "NeurIPS 2026"
- },
- {
   "arxiv": "2610.31574",
   "authors": [
    "Sihan Yang",
@@ -848,18 +834,6 @@
   "summary": "To address this, we propose a training-free, hierarchical token pruning framework that utilizes query guidance prior to executing any LLM blocks.",
   "title": "Hierarchical and Query-Aware Visual Token Pruning for High-Resolution LVLMs",
   "venue": ""
- },
- {
-  "arxiv": "2610.23324",
-  "authors": [
-   "Eunju Park",
-   "Uiwon Hwang"
-  ],
-  "code": "https://github.com/pej0918/CatchUp",
-  "date": "2026-10-16",
-  "summary": "We propose CatchUp, a training-free framework combining reversible visual-token routing with Local Transition Correction (LTC).",
-  "title": "CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models",
-  "venue": "WACV 2027"
  },
  {
   "arxiv": "2610.24005",
@@ -982,41 +956,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2611.00058",
-  "authors": [
-   "Pengcheng Zheng",
-   "Chaoning Zhang",
-   "Ya Wen",
-   "Jiaxin Huang",
-   "Jiaquan Zhang",
-   "Caiyan Qin",
-   "Kuien Liu",
-   "Sheng Zheng",
-   "Pietro Liò",
-   "Yang Yang"
-  ],
-  "code": "",
-  "date": "2026-10-12",
-  "summary": "To address this issue, we propose CAPruner, a causality-driven visual token reduction framework that formulates token importance in terms of controlled model-internal interventions.",
-  "title": "Beyond Correlation: Causality-Driven Visual Token Reduction for MLLMs via Counterfactual Intervention",
-  "venue": ""
- },
- {
-  "arxiv": "2610.16615",
-  "authors": [
-   "Yihang Huang",
-   "Peisong Wen",
-   "Chenhao Zhou",
-   "Difu Feng",
-   "Qianqian Xu"
-  ],
-  "code": "",
-  "date": "2026-10-12",
-  "summary": "Based on these observations, we propose SAVER, a framework for Sample-Aware relevance-diversity balanced Visual tokEn Reduction.",
-  "title": "When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction",
-  "venue": ""
- },
- {
   "arxiv": "2610.13858",
   "authors": [
    "Magdalena Trędowicz",
@@ -1115,25 +1054,6 @@
   "date": "2026-10-07",
   "summary": "To address this limitation, we propose ReFIT, an instruction-guided visual token reduction framework for efficient LVLM inference.",
   "title": "Adaptive Visual Token Reduction for Accelerated Image Understanding",
-  "venue": ""
- },
- {
-  "arxiv": "2610.08341",
-  "authors": [
-   "Shuo Yang",
-   "Changbai Li",
-   "Linlin Yang",
-   "Huobin Tan",
-   "Rongyu Chen",
-   "Tongfei Chen",
-   "Tian Wang",
-   "Sheng Xu",
-   "Baochang Zhang"
-  ],
-  "code": "",
-  "date": "2026-10-06",
-  "summary": "Accordingly, for the implementation, we propose DIPrune, a rank-based framework that employs a dual importance scoring mechanism to jointly optimize intra-layer static feature saliency and inter-layer dynamic semantic evolution.",
-  "title": "DIPrune: Task-Aware Token Pruning with Dual Importance for Efficient Multimodal Language Models",
   "venue": ""
  },
  {
