@@ -465,18 +465,6 @@
   "venue": "EACL 2027"
  },
  {
-  "arxiv": "2612.00844",
-  "authors": [
-   "Xia Guo",
-   "Huilong Pi"
-  ],
-  "code": "",
-  "date": "2026-12-01",
-  "summary": "We propose StandIn, in which each kept token, chosen by coverage-based selection, stands in for the tokens it replaces: it stays at its original position and inherits their attention mass through a log-mass logit bias, calibrated without labels on 100 unlabeled images.",
-  "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
-  "venue": ""
- },
- {
   "arxiv": "2611.39210",
   "authors": [
    "Nitish Shukla",
@@ -625,22 +613,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2611.20505",
-  "authors": [
-   "Chaehee Song",
-   "Seokil Ham",
-   "KiHyun Seol",
-   "Jihyun Lee",
-   "Yubin Choi",
-   "Changick Kim"
-  ],
-  "code": "",
-  "date": "2026-11-16",
-  "summary": "We analyze token selection under semantics-preserving perturbations and across representative pruning criteria, revealing two limitations.",
-  "title": "How Reliable Is Visual Token Selection? Rethinking Pruning in Multimodal LLMs",
-  "venue": "EACL 2027"
- },
- {
   "arxiv": "2611.20006",
   "authors": [
    "Yuxuan Wang",
@@ -731,21 +703,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2611.04537",
-  "authors": [
-   "Zihao Qi",
-   "Zhibo Zhang",
-   "Miaoxin Zhang",
-   "Jincheng Cai",
-   "Zengqiang Yan"
-  ],
-  "code": "",
-  "date": "2026-11-03",
-  "summary": "Based on this observation, we propose BtsPruner, a training-free role-aware visual token pruning framework that preserves complementary token roles under a fixed budget.",
-  "title": "BtsPruner: Role-Aware Visual Token Pruning for Large Vision-Language Models",
-  "venue": ""
- },
- {
   "arxiv": "2611.00351",
   "authors": [
    "Nitish Shukla",
@@ -758,39 +715,6 @@
   "summary": "We propose SIEVE, a training-free, single-pass framework that jointly allocates visual tokens across images and decoder depth.",
   "title": "SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression",
   "venue": ""
- },
- {
-  "arxiv": "2610.38303",
-  "authors": [
-   "Intaek Shin",
-   "Geuntaek Lim",
-   "Sungjune Park",
-   "Yukyung Choi"
-  ],
-  "code": "https://github.com/sejong-rcv/ST-Pruner",
-  "date": "2026-10-28",
-  "summary": "We therefore propose ST-Pruner (Spectral-Textual Pruner), a training-free framework for pre-LLM visual-token selection.",
-  "title": "Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance",
-  "venue": "WACV 2027"
- },
- {
-  "arxiv": "2610.36986",
-  "authors": [
-   "Rinyoichi Takezoe",
-   "Yaqian Li",
-   "Weiren Wang",
-   "Zihao Bo",
-   "Huihong Shi",
-   "Anzhou Hou",
-   "Mo Guang",
-   "Jiale Yan",
-   "Kaiwen Long"
-  ],
-  "code": "",
-  "date": "2026-10-27",
-  "summary": "To address these challenges, we propose LearnPrunerV2, which extends the previous two-stage heuristic framework (LearnPruner) into a fully learnable architecture.",
-  "title": "LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models",
-  "venue": "ACM Multimedia 2026"
  },
  {
   "arxiv": "2610.36671",

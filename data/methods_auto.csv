@@ -1,7 +1,12 @@
 Method,Venue,Year,Paper,Code
+BtsPruner,arXiv,2026,https://arxiv.org/abs/2611.04537,
 CARVE,AAAI 2027,2026,https://arxiv.org/abs/2612.34370,
+CoRePruner,EACL 2027,2026,https://arxiv.org/abs/2611.20505,
 HyperPrune,arXiv,2026,https://arxiv.org/abs/2612.42791,
+LearnPrunerV2,ACM Multimedia 2026,2026,https://arxiv.org/abs/2610.36986,
 MIGPruner,AAAI 2027,2026,https://arxiv.org/abs/2612.20431,
 PLD-Prune,AAAI 2027,2026,https://arxiv.org/abs/2612.10826,
 SHARP,AAAI 2027,2026,https://arxiv.org/abs/2612.34553,https://github.com/chssong/relevance-trap
+ST-Pruner,WACV 2027,2026,https://arxiv.org/abs/2610.38303,https://github.com/sejong-rcv/ST-Pruner
+StandIn,arXiv,2026,https://arxiv.org/abs/2612.00844,
 VIVA,arXiv,2026,https://arxiv.org/abs/2612.32775,
