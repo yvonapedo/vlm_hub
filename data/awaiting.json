@@ -1,5 +1,34 @@
 [
  {
+  "arxiv": "2612.48193",
+  "authors": [
+   "Xiang Xia",
+   "Donglai Li",
+   "Cheng Yan",
+   "Wuyang Zhang"
+  ],
+  "code": "",
+  "date": "2026-12-30",
+  "summary": "Diffusion vision-language models (dVLMs) repeatedly process numerous visual tokens during denoising, incurring substantial inference cost.",
+  "title": "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
+  "venue": ""
+ },
+ {
+  "arxiv": "2612.47583",
+  "authors": [
+   "Junyu Lu",
+   "Yueqin Diao",
+   "Hao Lin",
+   "Huihui Fang",
+   "Yanwu Xu"
+  ],
+  "code": "",
+  "date": "2026-12-30",
+  "summary": "We propose ClipForest, a training-free, model-agnostic framework for visual token compression in 3D medical image understanding.",
+  "title": "ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images",
+  "venue": ""
+ },
+ {
   "arxiv": "2612.43259",
   "authors": [
    "Xinqing Li",
@@ -1120,22 +1149,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2609.37581",
-  "authors": [
-   "Jing Wang",
-   "Zhiping Wu",
-   "Dongdong Ren",
-   "Youfang Han",
-   "Wei Zhao",
-   "Wenbin Li"
-  ],
-  "code": "",
-  "date": "2026-09-29",
-  "summary": "Motivated by these findings, we propose TReVS, a training-free framework that combines textual relevance with vision-encoder saliency for pre-LLM pruning and leverages high-variance attention heads to remove task-irrelevant tokens at shallow-to-intermediate layers of the LLM.",
-  "title": "TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning",
-  "venue": ""
- },
- {
   "arxiv": "2609.36916",
   "authors": [
    "Weixuan Li",
@@ -1255,21 +1268,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2609.34867",
-  "authors": [
-   "Haizhao Jing",
-   "Zhenhao Shang",
-   "Haokui Zhang",
-   "Rong Xiao",
-   "Peng Wang"
-  ],
-  "code": "",
-  "date": "2026-09-28",
-  "summary": "We revisit these designs and present P4Q, a practical co-design framework that jointly optimizes visual token pruning and low-bit quantization for efficient VLM inference.",
-  "title": "P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration",
-  "venue": ""
- },
- {
   "arxiv": "2609.34861",
   "authors": [
    "Minchan Kang",
@@ -1282,49 +1280,6 @@
   "date": "2026-09-28",
   "summary": "We find that applying textual guidance too early can limit its ability to identify answer-relevant visual regions, whereas text-to-visual attention becomes more informative at intermediate decoder depths.",
   "title": "When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model",
-  "venue": ""
- },
- {
-  "arxiv": "2609.34558",
-  "authors": [
-   "Xu Li",
-   "Yuxuan Liang",
-   "Yi Zheng",
-   "Zhe Liu",
-   "Xiaolei Chen",
-   "Haotian Chen",
-   "Rui Zhu",
-   "Fan Shi",
-   "Xiangyang Xue"
-  ],
-  "code": "",
-  "date": "2026-09-28",
-  "summary": "From this perspective, we propose ACPruner, a training-free visual token pruning framework for efficient LVLM inference.",
-  "title": "ACPruner: Visual Token Pruning as Biased Attention Coverage Maximization in LVLMs",
-  "venue": ""
- },
- {
-  "arxiv": "2609.34330",
-  "authors": [
-   "Tinghao Wang",
-   "Yichen Guo",
-   "Qizhe Zhang",
-   "Yuan Zhang",
-   "Weimin Ouyang",
-   "Rui Huang",
-   "Jiajun Cao",
-   "Sixiang Chen",
-   "Hao Jiang",
-   "Jixian Wu",
-   "Zheng Lu",
-   "Bofan Zhu",
-   "Renyuan Li",
-   "Shanghang Zhang"
-  ],
-  "code": "https://github.com/MAX-7237/MiCo",
-  "date": "2026-09-28",
-  "summary": "Multimodal large language models (MLLMs) have demonstrated impressive performance in multimodal understanding, but processing large numbers of visual tokens results in high computational costs.",
-  "title": "MiCo: Mutual Information Coverage Optimization through Semantic Erasure Modeling for Efficient MLLM Inference",
   "venue": ""
  },
  {
@@ -1597,55 +1552,6 @@
   "date": "2026-09-02",
   "summary": "We propose CoverPruner, a training-free pruner that asks the complementary demand-side question: after a token is removed, which surviving original token represents it for the target VLM?",
   "title": "Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization",
-  "venue": "EMNLP 2026"
- },
- {
-  "arxiv": "2609.01224",
-  "authors": [
-   "Yuanyuan Jia",
-   "Shunpu Tang",
-   "Qianqian Yang"
-  ],
-  "code": "https://github.com/yuanyuanjia71-spec/S2Prune",
-  "date": "2026-09-01",
-  "summary": "Motivated by this, we propose S^2Prune, a training-free pruning method that preserves spatial coverage while adapting token density to local image structure.",
-  "title": "S^2Prune: Spatially Structured Visual Token Pruning for Multimodal Large Language Models",
-  "venue": ""
- },
- {
-  "arxiv": "2609.01004",
-  "authors": [
-   "Shiyu Li",
-   "Zi-Yuan Hu",
-   "Shijia Huang",
-   "Yanyang Li",
-   "Yiwu Zhong",
-   "Liwei Wang"
-  ],
-  "code": "https://github.com/LaVi-Lab/SinkPruner",
-  "date": "2026-09-01",
-  "summary": "Motivated by this observation, we propose SinkPruner, a training-free visual token pruning framework for efficient MLLM inference.",
-  "title": "SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models",
-  "venue": "EMNLP 2026"
- },
- {
-  "arxiv": "2609.00667",
-  "authors": [
-   "Siyi Liu",
-   "Hanjun Yang",
-   "Chenchen Zhang",
-   "Xiaorong Zhu",
-   "Xinyu Zuo",
-   "Lisheng Duan",
-   "Haijin Liang",
-   "Jin Ma",
-   "Junfu Pu",
-   "Yongqi Zhang"
-  ],
-  "code": "",
-  "date": "2026-09-01",
-  "summary": "We propose RaDiCal (Rank-Discriminative Calibration), a training-free framework that uses normalized attention entropy to decide when saliency can be trusted, fusing it with an attention-free rank-discriminative prior and selecting pruning layers from the same trust landscape.",
-  "title": "From Saliency to Discriminability: Rank-Preserving Visual Token Pruning for VLM Rerankers",
   "venue": "EMNLP 2026"
  }
 ]

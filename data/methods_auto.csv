@@ -1,4 +1,5 @@
 Method,Venue,Year,Paper,Code
+ACPruner,arXiv,2026,https://arxiv.org/abs/2609.34558,
 BtsPruner,arXiv,2026,https://arxiv.org/abs/2611.04537,
 CAPruner,arXiv,2026,https://arxiv.org/abs/2611.00058,
 CARVE,AAAI 2027,2026,https://arxiv.org/abs/2612.34370,
@@ -7,11 +8,14 @@ CoRePruner,EACL 2027,2026,https://arxiv.org/abs/2611.20505,
 DIPrune,arXiv,2026,https://arxiv.org/abs/2610.08341,
 HyperPrune,arXiv,2026,https://arxiv.org/abs/2612.42791,
 LearnPrunerV2,ACM Multimedia 2026,2026,https://arxiv.org/abs/2610.36986,
+MiCo,arXiv,2026,https://arxiv.org/abs/2609.34330,https://github.com/MAX-7237/MiCo
 MIGPruner,AAAI 2027,2026,https://arxiv.org/abs/2612.20431,
+P4Q,arXiv,2026,https://arxiv.org/abs/2609.34867,
 PLD-Prune,AAAI 2027,2026,https://arxiv.org/abs/2612.10826,
 QViD,NeurIPS 2026,2026,https://arxiv.org/abs/2610.33215,
 SAVER,arXiv,2026,https://arxiv.org/abs/2610.16615,
 SHARP,AAAI 2027,2026,https://arxiv.org/abs/2612.34553,https://github.com/chssong/relevance-trap
 ST-Pruner,WACV 2027,2026,https://arxiv.org/abs/2610.38303,https://github.com/sejong-rcv/ST-Pruner
 StandIn,arXiv,2026,https://arxiv.org/abs/2612.00844,
+TReVS,arXiv,2026,https://arxiv.org/abs/2609.37581,
 VIVA,arXiv,2026,https://arxiv.org/abs/2612.32775,
