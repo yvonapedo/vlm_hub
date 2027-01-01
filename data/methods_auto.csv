@@ -1,21 +1,30 @@
 Method,Venue,Year,Paper,Code
 ACPruner,arXiv,2026,https://arxiv.org/abs/2609.34558,
+AutoPrune,arXiv,2026,https://arxiv.org/abs/2608.07193,
 BtsPruner,arXiv,2026,https://arxiv.org/abs/2611.04537,
 CAPruner,arXiv,2026,https://arxiv.org/abs/2611.00058,
 CARVE,AAAI 2027,2026,https://arxiv.org/abs/2612.34370,
 CatchUp,WACV 2027,2026,https://arxiv.org/abs/2610.23324,https://github.com/pej0918/CatchUp
 CoRePruner,EACL 2027,2026,https://arxiv.org/abs/2611.20505,
+CoverPruner,EMNLP 2026,2026,https://arxiv.org/abs/2609.03158,
 DIPrune,arXiv,2026,https://arxiv.org/abs/2610.08341,
+E2S-Pruner,arXiv,2026,https://arxiv.org/abs/2608.23253,https://github.com/taoyu-qian/E2S-Pruner.git
+HAP,EMNLP 2026,2026,https://arxiv.org/abs/2608.23921,https://github.com/baokou-fw2/HAP
 HyperPrune,arXiv,2026,https://arxiv.org/abs/2612.42791,
 LearnPrunerV2,ACM Multimedia 2026,2026,https://arxiv.org/abs/2610.36986,
 MiCo,arXiv,2026,https://arxiv.org/abs/2609.34330,https://github.com/MAX-7237/MiCo
 MIGPruner,AAAI 2027,2026,https://arxiv.org/abs/2612.20431,
 P4Q,arXiv,2026,https://arxiv.org/abs/2609.34867,
 PLD-Prune,AAAI 2027,2026,https://arxiv.org/abs/2612.10826,
+ProViP,arXiv,2026,https://arxiv.org/abs/2608.25332,
+QCPruner,arXiv,2026,https://arxiv.org/abs/2609.19990,
 QViD,NeurIPS 2026,2026,https://arxiv.org/abs/2610.33215,
+RoRA,arXiv,2026,https://arxiv.org/abs/2608.07088,https://github.com/LukieLuu/RoRA
 SAVER,arXiv,2026,https://arxiv.org/abs/2610.16615,
 SHARP,AAAI 2027,2026,https://arxiv.org/abs/2612.34553,https://github.com/chssong/relevance-trap
+SinkPruner,EMNLP 2026,2026,https://arxiv.org/abs/2609.01004,https://github.com/LaVi-Lab/SinkPruner
 ST-Pruner,WACV 2027,2026,https://arxiv.org/abs/2610.38303,https://github.com/sejong-rcv/ST-Pruner
 StandIn,arXiv,2026,https://arxiv.org/abs/2612.00844,
+STAR-Pro,arXiv,2026,https://arxiv.org/abs/2609.05916,https://github.com/EasonAI-5589/starpro
 TReVS,arXiv,2026,https://arxiv.org/abs/2609.37581,
 VIVA,arXiv,2026,https://arxiv.org/abs/2612.32775,

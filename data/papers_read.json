@@ -1,4 +1,124 @@
 {
+ "2608.07088": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2608.07193": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2608.07427": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.09176": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.13226": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.19285": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.23253": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2608.23921": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2608.25332": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2608.26806": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.27206": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2608.30263": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.00667": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.01004": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2609.01224": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.03158": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2609.05916": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
+ "2609.08345": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.10346": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.13804": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.15131": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.15671": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.16841": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2609.19990": {
+  "read": "2027-01-01",
+  "reader": 1,
+  "result": "added"
+ },
  "2609.23715": {
   "read": "2026-12-31",
   "reader": 1,
@@ -536,6 +656,11 @@
  },
  "2612.48193": {
   "read": "2026-12-31",
+  "reader": 1,
+  "result": "no scores found"
+ },
+ "2612.49553": {
+  "read": "2027-01-01",
   "reader": 1,
   "result": "no scores found"
  }

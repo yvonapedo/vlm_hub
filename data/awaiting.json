@@ -1,5 +1,16 @@
 [
  {
+  "arxiv": "2612.49553",
+  "authors": [
+   "Rui Peng"
+  ],
+  "code": "",
+  "date": "2026-12-31",
+  "summary": "We present ReSnap, a training-free, zero-threshold framework pairing RD-Router -- which balances cross-scale resize distortion against spatially calibrated effective rank to route each image across pure resizing, pre-scaling, or full-resolution pruning -- with ManifoldSnap, which snaps uncentered foreground weights strictly onto intact tokens via lightweight Voronoi-medoid quantization.",
+  "title": "When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection",
+  "venue": ""
+ },
+ {
   "arxiv": "2612.48193",
   "authors": [
    "Xiang Xia",
@@ -1402,23 +1413,6 @@
   "venue": ""
  },
  {
-  "arxiv": "2609.19990",
-  "authors": [
-   "Shengli He",
-   "Yongchao Liang",
-   "Roumeng He",
-   "Junjie Zeng",
-   "Jiyuan He",
-   "Can Wu",
-   "Li Zheng"
-  ],
-  "code": "",
-  "date": "2026-09-17",
-  "summary": "We introduce QCPruner, which makes both roles query-conditioned through bilateral utility weighting.",
-  "title": "QCPruner: Query-Conditioned Population Coverage for Visual Token Pruning",
-  "venue": ""
- },
- {
   "arxiv": "2609.16841",
   "authors": [
    "Zhenbin Wang",
@@ -1509,49 +1503,5 @@
   "summary": "To this end, we introduce CoVeR, a deterministic, training-free token selection method based on 3D spatial coverage.",
   "title": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
   "venue": ""
- },
- {
-  "arxiv": "2609.05916",
-  "authors": [
-   "Yichen Guo",
-   "Tinghao Wang",
-   "Qizhe Zhang",
-   "Lingbei Meng",
-   "Yuan Zhang",
-   "Jiajun Cao",
-   "Hao Jiang",
-   "Chenwei Wu",
-   "Jixian Wu",
-   "Sixiang Chen",
-   "Tao Luo",
-   "Hongyang Cheng",
-   "Kai Tang",
-   "Chenxi Li",
-   "Renyuan Li",
-   "Xiande Huang",
-   "Wenya Wang",
-   "Shanghang Zhang"
-  ],
-  "code": "https://github.com/EasonAI-5589/starpro",
-  "date": "2026-09-05",
-  "summary": "We therefore propose STAR-Pro (STage-Wise Adaptive Token Reduction with Progressive Refinement), a training-free two-stage framework.",
-  "title": "STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models",
-  "venue": ""
- },
- {
-  "arxiv": "2609.03158",
-  "authors": [
-   "Qingchan Zhu",
-   "Weihang You",
-   "Hanqi Jiang",
-   "Changdi Yang",
-   "Tianming Liu",
-   "Geng Yuan"
-  ],
-  "code": "",
-  "date": "2026-09-02",
-  "summary": "We propose CoverPruner, a training-free pruner that asks the complementary demand-side question: after a token is removed, which surviving original token represents it for the target VLM?",
-  "title": "Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization",
-  "venue": "EMNLP 2026"
  }
 ]
